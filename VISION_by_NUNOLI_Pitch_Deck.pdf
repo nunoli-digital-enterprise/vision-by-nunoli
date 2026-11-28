@@ -1,0 +1,208 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R 12 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 367 >>
+stream
+BT
+/F1 20 Tf
+50 740 Td
+(VISION by NUNOLI - Pitch Deck) Tj
+/F1 12 Tf
+0 -34 Td
+(Voice-Activated Smart Eye for Blind and Low-Vision People) Tj
+0 -20 Td
+(Hackathon Prototype | Android + Ray-Ban Meta Gen 2 + Docker Companion) Tj
+0 -20 Td
+() Tj
+0 -20 Td
+(Submitted by: NUNOLI) Tj
+0 -20 Td
+(Core Languages: Tamil \(ta-IN\), Hindi \(hi-IN\), and mixed English) Tj
+0 -20 Td
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 1023 >>
+stream
+BT
+/F1 20 Tf
+50 740 Td
+(1. Problem and Solution) Tj
+/F1 12 Tf
+0 -34 Td
+(PROBLEM:) Tj
+0 -20 Td
+(- Blind and low-vision pedestrians face daily barriers in last-10-meter) Tj
+0 -20 Td
+(  entrance finding, reading printed labels/signs, and hands-free messaging.) Tj
+0 -20 Td
+(- Existing apps assume English-only rigid commands or cluttered touch UIs.) Tj
+0 -20 Td
+() Tj
+0 -20 Td
+(SOLUTION \(VISION by NUNOLI\):) Tj
+0 -20 Td
+(- Pairs camera glasses \(Ray-Ban Meta Gen 2 via Meta Wearables DAT\) with) Tj
+0 -20 Td
+(  an eyes-free Android app \(and zero-key Docker web companion on port 3000\).) Tj
+0 -20 Td
+(- Understands natural code-mixed Tamil & Hindi \('Library-ku polam',) Tj
+0 -20 Td
+(  'Munnadi enna irukku?', 'Saamne kya hai?'\) via Sarvam Saaras v4 & Bulbul.) Tj
+0 -20 Td
+(- Delivers live scene description, offline ML Kit OCR, in-app walking) Tj
+0 -20 Td
+(  guidance, entrance aiming, hands-free WhatsApp RemoteInput reply,) Tj
+0 -20 Td
+(  Spotify playback, real Open-Meteo weather, haptic cues, and SOS.) Tj
+0 -20 Td
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 721 >>
+stream
+BT
+/F1 20 Tf
+50 740 Td
+(2. Who It Is For and Market Size) Tj
+/F1 12 Tf
+0 -34 Td
+(PRIMARY USERS:) Tj
+0 -20 Td
+(- Blind and low-vision commuters, college students, and elderly users) Tj
+0 -20 Td
+(  who speak Tamil, Hindi, and everyday mixed English.) Tj
+0 -20 Td
+(- Caregivers who configure trusted SOS contacts and safety settings.) Tj
+0 -20 Td
+() Tj
+0 -20 Td
+(MARKET SCALE:) Tj
+0 -20 Td
+(- Global: 2.2 billion people have vision impairment \(WHO\), including) Tj
+0 -20 Td
+(  ~43 million blind and ~295 million with moderate-to-severe impairment.) Tj
+0 -20 Td
+(- India: ~4.95 million blind people and ~70 million with vision) Tj
+0 -20 Td
+(  impairment, where regional-English code-mixing is the daily norm.) Tj
+0 -20 Td
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 948 >>
+stream
+BT
+/F1 20 Tf
+50 740 Td
+(3. What It Depends On \(Services, Cost, Fallbacks\)) Tj
+/F1 12 Tf
+0 -34 Td
+(KEY DEPENDENCIES & FALLBACKS:) Tj
+0 -20 Td
+(- Speech \(Sarvam Saaras v4 codemix STT + Bulbul TTS\):) Tj
+0 -20 Td
+(  If costly or down -> falls back to on-device Android TTS + local) Tj
+0 -20 Td
+(  MultilingualIntentParser so core safety and OCR keep working.) Tj
+0 -20 Td
+(- Vision & Conversational NLU \(Gemini 2.5 Flash / Sarvam-M\):) Tj
+0 -20 Td
+(  Keys stay on backend proxy; frames stay transient in memory.) Tj
+0 -20 Td
+(  If unavailable -> offline ML Kit OCR + local luminance/color analyzer.) Tj
+0 -20 Td
+(- Smart Glasses \(Meta Wearables DAT for Ray-Ban Meta Gen 2\):) Tj
+0 -20 Td
+(  Abstracted behind GlassesCameraSource for affordable glasses later.) Tj
+0 -20 Td
+(- Navigation & Info: Google Navigation SDK \(walking\), Open-Meteo) Tj
+0 -20 Td
+(  weather \(free, no key\), Android NotificationListenerService, SmsManager.) Tj
+0 -20 Td
+ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 823 >>
+stream
+BT
+/F1 20 Tf
+50 740 Td
+(4. Launch Plan) Tj
+/F1 12 Tf
+0 -34 Td
+(PHASE 1 - Campus & Blind-Association Pilot \(Months 1-2\):) Tj
+0 -20 Td
+(- Partner with 20-30 blind/low-vision students and welfare NGOs in) Tj
+0 -20 Td
+(  Tamil Nadu and NCR to validate locked-phone wake, WhatsApp) Tj
+0 -20 Td
+(  hands-free reply, and real campus entrance finding.) Tj
+0 -20 Td
+() Tj
+0 -20 Td
+(PHASE 2 - Affordable Hardware Support \(Months 3-4\):) Tj
+0 -20 Td
+(- Add lower-cost camera glasses and chest-mount phone mode via the) Tj
+0 -20 Td
+(  GlassesCameraSource adapter so users do not need expensive eyewear.) Tj
+0 -20 Td
+() Tj
+0 -20 Td
+(PHASE 3 - Community & NGO Distribution \(Months 5-6\):) Tj
+0 -20 Td
+(- Caregiver onboarding packs, offline language packs, and institutional) Tj
+0 -20 Td
+(  accessibility partnerships.) Tj
+0 -20 Td
+ET
+endstream
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000141 00000 n 
+0000000211 00000 n 
+0000000337 00000 n 
+0000000755 00000 n 
+0000000881 00000 n 
+0000001956 00000 n 
+0000002082 00000 n 
+0000002854 00000 n 
+0000002982 00000 n 
+0000003982 00000 n 
+0000004110 00000 n 
+trailer
+<< /Size 14 /Root 1 0 R >>
+startxref
+4985
+%%EOF

@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.VisionByNunoli" parent="android:Theme.Material.NoActionBar" />
+</resources>
