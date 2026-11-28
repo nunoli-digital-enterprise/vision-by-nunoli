@@ -12,21 +12,21 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
 endobj
 5 0 obj
-<< /Length 367 >>
+<< /Length 430 >>
 stream
 BT
 /F1 20 Tf
 50 740 Td
-(VISION by NUNOLI - Pitch Deck) Tj
+(VISION by NUNOLI - Hackathon Pitch Deck) Tj
 /F1 12 Tf
 0 -34 Td
 (Voice-Activated Smart Eye for Blind and Low-Vision People) Tj
 0 -20 Td
-(Hackathon Prototype | Android + Ray-Ban Meta Gen 2 + Docker Companion) Tj
+(Hackathon Prototype | Android + Ray-Ban Meta Gen 2 + Docker \(Port 3000\)) Tj
 0 -20 Td
 () Tj
 0 -20 Td
-(Submitted by: NUNOLI) Tj
+(GitHub: https://github.com/nunoli-digital-enterprise/vision-by-nunoli) Tj
 0 -20 Td
 (Core Languages: Tamil \(ta-IN\), Hindi \(hi-IN\), and mixed English) Tj
 0 -20 Td
@@ -37,7 +37,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
 endobj
 7 0 obj
-<< /Length 1023 >>
+<< /Length 952 >>
 stream
 BT
 /F1 20 Tf
@@ -59,17 +59,15 @@ BT
 0 -20 Td
 (- Pairs camera glasses \(Ray-Ban Meta Gen 2 via Meta Wearables DAT\) with) Tj
 0 -20 Td
-(  an eyes-free Android app \(and zero-key Docker web companion on port 3000\).) Tj
+(  an eyes-free Android app and a zero-key Docker web companion \(port 3000\).) Tj
 0 -20 Td
 (- Understands natural code-mixed Tamil & Hindi \('Library-ku polam',) Tj
 0 -20 Td
 (  'Munnadi enna irukku?', 'Saamne kya hai?'\) via Sarvam Saaras v4 & Bulbul.) Tj
 0 -20 Td
-(- Delivers live scene description, offline ML Kit OCR, in-app walking) Tj
+(- Delivers live scene & object detection, offline OCR, walking guidance,) Tj
 0 -20 Td
-(  guidance, entrance aiming, hands-free WhatsApp RemoteInput reply,) Tj
-0 -20 Td
-(  Spotify playback, real Open-Meteo weather, haptic cues, and SOS.) Tj
+(  entrance aiming, hands-free WhatsApp RemoteInput reply, Spotify, and SOS.) Tj
 0 -20 Td
 ET
 endstream
@@ -113,7 +111,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
 endobj
 11 0 obj
-<< /Length 948 >>
+<< /Length 962 >>
 stream
 BT
 /F1 20 Tf
@@ -123,25 +121,25 @@ BT
 0 -34 Td
 (KEY DEPENDENCIES & FALLBACKS:) Tj
 0 -20 Td
-(- Speech \(Sarvam Saaras v4 codemix STT + Bulbul TTS\):) Tj
+(- Speech & Chat AI \(Sarvam Saaras v4, sarvam-105b-conversations, Bulbul v3\):) Tj
 0 -20 Td
-(  If costly or down -> falls back to on-device Android TTS + local) Tj
+(  If costly or down -> falls back to on-device Android TTS, browser) Tj
 0 -20 Td
-(  MultilingualIntentParser so core safety and OCR keep working.) Tj
+(  SpeechSynthesis, and local MultilingualIntentParser.) Tj
 0 -20 Td
-(- Vision & Conversational NLU \(Gemini 2.5 Flash / Sarvam-M\):) Tj
+(- Vision \(Optional Gemini 2.5 Flash + Zero-Key Local Fallback\):) Tj
 0 -20 Td
-(  Keys stay on backend proxy; frames stay transient in memory.) Tj
+(  On-device COCO-SSD object detection, ML Kit / Tesseract.js OCR, and) Tj
 0 -20 Td
-(  If unavailable -> offline ML Kit OCR + local luminance/color analyzer.) Tj
+(  pixel brightness/color analysis run with zero API keys.) Tj
 0 -20 Td
-(- Smart Glasses \(Meta Wearables DAT for Ray-Ban Meta Gen 2\):) Tj
+(- Wearable Camera: Meta Wearables DAT \(Ray-Ban Meta Gen 2\), abstracted) Tj
 0 -20 Td
-(  Abstracted behind GlassesCameraSource for affordable glasses later.) Tj
+(  behind GlassesCameraSource for lower-cost glasses in future.) Tj
 0 -20 Td
-(- Navigation & Info: Google Navigation SDK \(walking\), Open-Meteo) Tj
+(- Navigation & Weather: Google Navigation SDK \(Android\), OpenStreetMap) Tj
 0 -20 Td
-(  weather \(free, no key\), Android NotificationListenerService, SmsManager.) Tj
+(  Nominatim/OSRM \(web\), Open-Meteo weather \(free, no key required\).) Tj
 0 -20 Td
 ET
 endstream
@@ -193,16 +191,16 @@ xref
 0000000141 00000 n 
 0000000211 00000 n 
 0000000337 00000 n 
-0000000755 00000 n 
-0000000881 00000 n 
-0000001956 00000 n 
-0000002082 00000 n 
-0000002854 00000 n 
-0000002982 00000 n 
-0000003982 00000 n 
-0000004110 00000 n 
+0000000818 00000 n 
+0000000944 00000 n 
+0000001947 00000 n 
+0000002073 00000 n 
+0000002845 00000 n 
+0000002973 00000 n 
+0000003987 00000 n 
+0000004115 00000 n 
 trailer
 << /Size 14 /Root 1 0 R >>
 startxref
-4985
+4990
 %%EOF

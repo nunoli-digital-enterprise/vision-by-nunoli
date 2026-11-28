@@ -35,12 +35,11 @@ Voice-Activated Smart Eye for Blind & Low-Vision People
 ---
 
 ## Slide 4: What It Depends On (Services, Costs & Fallbacks)
-- **Speech-to-Text & TTS**: **Sarvam AI** (`saaras:v4` codemix STT, `bulbul:v4-flash` TTS).
-  - *If costly or unavailable*: Automatic fallback to on-device Android `TextToSpeech` + local `MultilingualIntentParser` + offline ML Kit OCR.
-- **Vision & Conversational NLU**: **Gemini 2.5 Flash** / **Sarvam-M** via our FastAPI backend proxy (keys stay off the device; frames remain transient in memory).
-  - *If unavailable*: On-device ML Kit OCR (`Read Text`), local luminance/color analyzer (`Light / Color`), and local rule-based intent parser still work offline.
+- **Speech & Conversational AI**: **Sarvam AI** (`saaras:v4` codemix STT, `sarvam-105b-conversations` chat NLU, `bulbul:v3` TTS).
+  - *If costly or unavailable*: Automatic fallback to on-device Android `TextToSpeech` + browser `SpeechSynthesis`, local `MultilingualIntentParser`, and offline ML Kit / Tesseract.js OCR so core safety and reading still work.
+- **Vision**: **Gemini 2.5 Flash** (optional backend VLM) + **on-device COCO-SSD object detection**, **ML Kit / Tesseract.js OCR**, and **pixel luminance/color analysis** (all working with zero API keys; frames remain transient in memory).
 - **Wearable Camera**: **Meta Wearables Device Access Toolkit** (`mwdat-core`, `mwdat-camera`) for Ray-Ban Meta Gen 2, abstracted behind `GlassesCameraSource` so lower-cost glasses can be plugged in later.
-- **Navigation**: **Google Navigation SDK for Android** (`TravelMode.WALKING`) + phone GPS/step sensors, with a labeled sample route fallback for demos.
+- **Navigation & Weather**: **Google Navigation SDK** (Android) + **OpenStreetMap Nominatim / OSRM** (web companion) + **Open-Meteo** live weather (free, no key required).
 
 ---
 
