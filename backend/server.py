@@ -509,8 +509,15 @@ async def home():
 
     async function handleVoiceCommand(text) {{
       const low = text.toLowerCase();
-      if (low.includes('front') || low.includes('munnadi') || low.includes('saamne') || low.includes('describe')) {{
-        await describeLiveFrame();
+      if (
+        low.includes('front') || low.includes('ahead') || low.includes('around') ||
+        low.includes('behind') || low.includes('what you see') || low.includes('do you see') ||
+        low.includes('can you see') || low.includes('camera') || low.includes('describe') ||
+        low.includes('munnadi') || low.includes('saamne') || low.includes('theriyudhu') ||
+        low.includes('dikh raha') || low.includes('முன்னாடி') || low.includes('தெரியுது') ||
+        low.includes('सामने') || low.includes('दिख रहा')
+      ) {{
+        await describeLiveFrame(text);
         return;
       }}
       if (low.includes('read') || low.includes('ezhuth') || low.includes('likha')) {{
@@ -552,6 +559,18 @@ async def home():
         }})
       }});
       const data = await res.json();
+      if (data.action === 'DESCRIBE_SCENE') {{
+        await describeLiveFrame(text);
+        return;
+      }}
+      if (data.action === 'READ_TEXT') {{
+        await readLiveFrame();
+        return;
+      }}
+      if (data.action === 'CHECK_LIGHT_OR_COLOR') {{
+        checkLightColor();
+        return;
+      }}
       if (data.action === 'TIME') {{
         const nowStr = new Date().toLocaleTimeString([], {{ hour: 'numeric', minute: '2-digit' }});
         speak(lang === 'ta-IN' ? `இப்போது நேரம் ${{nowStr}}.` : `अभी समय ${{nowStr}} है।`);
@@ -764,6 +783,7 @@ Return ONLY valid JSON with these keys:
   "target_language": "ta-IN" | "hi-IN" | null,
   "reply": "Short, warm, spoken response in the user's preferred language native script (Tamil or Hindi) with natural English terms if helpful, under 45 words."
 }
+Use action="DESCRIBE_SCENE" whenever the user asks what you see, what is in front/around/behind them, or about their surroundings (never claim you lack camera access; the app captures a live frame when you return DESCRIBE_SCENE).
 Use action="CHAT" for ANY general question, advice, casual conversation, follow-up, or open-ended request."""
 
 
