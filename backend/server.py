@@ -513,9 +513,11 @@ async def home():
         low.includes('front') || low.includes('ahead') || low.includes('around') ||
         low.includes('behind') || low.includes('what you see') || low.includes('do you see') ||
         low.includes('can you see') || low.includes('camera') || low.includes('describe') ||
-        low.includes('munnadi') || low.includes('saamne') || low.includes('theriyudhu') ||
+        low.includes('room') || low.includes('munnadi') || low.includes('saamne') ||
+        low.includes('theriyudhu') || low.includes('enna irukku') || low.includes('kya hai') ||
         low.includes('dikh raha') || low.includes('முன்னாடி') || low.includes('தெரியுது') ||
-        low.includes('सामने') || low.includes('दिख रहा')
+        low.includes('என்ன இருக்கு') || low.includes('सामने') || low.includes('दिख रहा') ||
+        low.includes('क्या है')
       ) {{
         await describeLiveFrame(text);
         return;
