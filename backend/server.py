@@ -711,12 +711,12 @@ async def analyze_vision(req: VisionRequest):
             if req.language_code == "ta-IN":
                 light = "இருட்டா இருக்கு" if luma < 45 else ("மங்கலான வெளிச்சம்" if luma < 110 else "நல்ல வெளிச்சம்")
                 side_ta = {"left": "இடது பக்கம்", "center": "நேரா முன்னாடி", "right": "வலது பக்கம்"}[busiest]
-                activity = f"{side_ta} பொருள் இருக்கு" if busy_val > 18 else "பெரிய தடை எதுவும் தெரியவில்லை, கவனமாக செல்லுங்க"
+                activity = f"{side_ta} பொருள் இருக்கு" if busy_val > 18 else "முன்னாடி தெளிவான பொருள்கள் எதுவும் அடையாளம் காணப்படவில்லை"
                 desc = f"{light}. {activity}."
             else:
                 light = "अंधेरा है" if luma < 45 else ("हल्की रोशनी है" if luma < 110 else "अच्छी रोशनी है")
                 side_hi = {"left": "बाईं तरफ", "center": "बिल्कुल सामने", "right": "दाईं तरफ"}[busiest]
-                activity = f"{side_hi} कोई वस्तु दिख रही है" if busy_val > 18 else "कोई बड़ा अवरोध नहीं दिख रहा, सावधानी से चलें"
+                activity = f"{side_hi} कोई वस्तु दिख रही है" if busy_val > 18 else "सामने कोई स्पष्ट वस्तु नहीं पहचानी गई"
                 desc = f"{light}। {activity}।"
             return {"description": desc}
         except Exception as exc:
